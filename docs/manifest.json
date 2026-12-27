@@ -1,0 +1,10 @@
+{
+  "name": "快银斗地主源码 KuaiYin DouDiZhu Source Code",
+  "short_name": "KuaiYin DouDiZhu",
+  "description": "斗地主源码、百人牛牛源码、飞禽走兽源码，Cocos2d-x Lua + Erlang + MySQL + 运营后台",
+  "lang": "zh-CN",
+  "start_url": "/kuaiyin-doudizhu/",
+  "display": "standalone",
+  "background_color": "#0c1424",
+  "theme_color": "#142443"
+}
